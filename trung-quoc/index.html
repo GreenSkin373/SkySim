@@ -106,6 +106,14 @@
       h1 { font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.12; font-weight: 900; letter-spacing: -0.02em; margin: 18px 0 16px; }
       h1 .hl-pink { color: #fe2c55; }
       h1 .hl-cyan { color: #25f4ee; }
+      /* wordplay & quoted highlights */
+      .hl-pair { color: var(--pink-ink); font-weight: 800; }
+      .how .hl-pair { color: #25f4ee; }
+      .hl-q { color: var(--cyan); background: var(--cyan-soft); padding: .06em .38em; border-radius: 6px; font-weight: 700; }
+      @media (prefers-color-scheme: dark) {
+        .hl-pair { color: var(--pink); }
+        .hl-q { color: #25f4ee; background: rgba(37, 200, 207, .18); }
+      }
       .hero-sub { font-size: 1.08rem; color: var(--on-dark-soft); max-width: 34rem; margin: 0 0 26px; }
       .hero-sub strong { color: var(--on-dark); }
       .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -332,7 +340,7 @@
         <div class="sec-head">
           <p class="kicker">Vấn đề ai đi Trung Quốc cũng gặp</p>
           <h2>Hạ cánh ở Bắc Kinh mà điện thoại như… cục gạch</h2>
-          <p>Trung Quốc chặn hầu hết app quốc tế trên mạng nội địa. Chuẩn bị sai cách kết nối là mất liên lạc, mất bản đồ, mất luôn kênh bán hàng của bạn suốt chuyến đi.</p>
+          <p>Trung Quốc chặn hầu hết app quốc tế trên mạng nội địa. Chuẩn bị sai cách kết nối là <span class="hl-pair">mất liên lạc</span>, <span class="hl-pair">mất bản đồ</span>, <span class="hl-pair">mất luôn kênh bán hàng</span> của bạn suốt chuyến đi.</p>
         </div>
         <div class="versus">
           <div class="panel bad">
@@ -362,7 +370,7 @@
       <div class="wrap">
         <div class="how">
           <div>
-            <h3>Vì sao eSIM dùng được TikTok mà SIM Trung Quốc thì không?</h3>
+            <h3>Vì sao <span class="hl-pair">eSIM dùng được TikTok</span> mà <span class="hl-pair">SIM Trung Quốc thì không</span>?</h3>
             <p>Tường lửa chỉ áp dụng với lưu lượng đi qua nhà mạng nội địa Trung Quốc. eSIM du lịch của SkySim là SIM quốc tế: khi bạn ở Trung Quốc, máy bắt sóng đối tác địa phương nhưng data được định tuyến qua hạ tầng quốc tế — giống cơ chế roaming của nhà mạng nước ngoài. Nhờ vậy các app quốc tế không bị chặn, và bạn không cần cài thêm bất kỳ VPN nào.</p>
           </div>
           <ol class="how-steps">
@@ -401,7 +409,7 @@
         <div class="sec-head">
           <p class="kicker">Chọn gói theo chuyến đi</p>
           <h2>Bạn đi mấy ngày, dùng data kiểu gì?</h2>
-          <p>Chọn nhanh bên dưới để xem mức data gợi ý. Giá từng gói được báo trực tiếp qua Zalo/hotline — SkySim chỉ chốt giá khi đã có bảng giá theo đúng ngày đi của bạn, không báo giá ảo.</p>
+          <p>Chọn nhanh bên dưới để xem mức data gợi ý. Giá từng gói được báo trực tiếp qua Zalo/hotline — SkySim chỉ <span class="hl-pair">chốt giá</span> khi đã có <span class="hl-pair">bảng giá</span> theo đúng ngày đi của bạn, không <span class="hl-pair">báo giá ảo</span>.</p>
         </div>
         <div class="builder">
           <div>
@@ -448,7 +456,7 @@
           <div class="aud-card">
             <span class="tag">Creator · Seller</span>
             <h3>Quay TikTok, bán hàng xuyên biên giới</h3>
-            <p>Đi lấy hàng Quảng Châu, quay review, livestream bán hàng — mất TikTok một ngày là mất doanh thu một ngày. Data ổn định, up video ngay tại chợ đầu mối.</p>
+            <p>Đi lấy hàng Quảng Châu, quay review, livestream bán hàng — <span class="hl-pair">mất TikTok một ngày</span> là <span class="hl-pair">mất doanh thu một ngày</span>. Data ổn định, up video ngay tại chợ đầu mối.</p>
           </div>
           <div class="aud-card">
             <span class="tag">Công tác · Hội chợ</span>
@@ -526,7 +534,7 @@
             <button type="button" class="btn btn-cyan" id="check-btn">Kiểm tra</button>
           </div>
           <div class="checker-result" id="check-result" role="status"></div>
-          <p class="fineprint">Cách tự kiểm tra chắc chắn nhất: vào Cài đặt → Di động (hoặc Kết nối → Quản lý SIM), nếu thấy tuỳ chọn "Thêm eSIM" thì máy dùng được. Danh sách trên là các dòng phổ biến tại Việt Nam, tư vấn viên sẽ xác nhận lại theo đúng máy của bạn.</p>
+          <p class="fineprint">Cách tự kiểm tra chắc chắn nhất: vào Cài đặt → Di động (hoặc Kết nối → Quản lý SIM), nếu thấy tuỳ chọn <span class="hl-q">“Thêm eSIM”</span> thì máy dùng được. Danh sách trên là các dòng phổ biến tại Việt Nam, tư vấn viên sẽ xác nhận lại theo đúng máy của bạn.</p>
         </div>
       </div>
     </section>
@@ -565,7 +573,7 @@
           </details>
           <details>
             <summary>Đi nhiều thành phố, cả Hong Kong / Đài Loan thì sao?</summary>
-            <div class="a"><p>Nếu lịch trình qua nhiều nước/khu vực, hãy báo rõ trong form tư vấn — SkySim sẽ gợi ý gói khu vực dùng chung thay vì mua lẻ từng nước, thường tiện và rẻ hơn.</p></div>
+            <div class="a"><p>Nếu lịch trình qua nhiều nước/khu vực, hãy báo rõ trong form tư vấn — SkySim sẽ gợi ý <span class="hl-pair">gói khu vực dùng chung</span> thay vì <span class="hl-pair">mua lẻ từng nước</span>, thường tiện và rẻ hơn.</p></div>
           </details>
         </div>
       </div>
@@ -683,9 +691,9 @@
 
       // ---- eSIM checker ----
       var answers = {
-        yes: { cls: "yes", title: "Máy của bạn dùng được eSIM ✓", body: "Cài sẵn eSIM SkySim trước ngày bay là xong. Để chắc chắn 100%, mở Cài đặt → Di động và kiểm tra mục \u201CThêm eSIM\u201D, hoặc để tư vấn viên xác nhận khi báo giá." },
+        yes: { cls: "yes", title: "Máy của bạn dùng được eSIM ✓", body: "Cài sẵn eSIM SkySim trước ngày bay là xong. Để chắc chắn 100%, mở Cài đặt → Di động và kiểm tra mục <span class='hl-q'>\u201CThêm eSIM\u201D</span>, hoặc để tư vấn viên xác nhận khi báo giá." },
         no: { cls: "no", title: "Máy này không hỗ trợ eSIM", body: "Đừng lo — SkySim có phương án SIM vật lý du lịch hoặc bạn có thể lắp eSIM vào máy phụ/tablet hỗ trợ eSIM đi kèm. Nhắn Zalo để được tư vấn phương án phù hợp." },
-        cond: { cls: "yes", title: "Có thể hỗ trợ — cần kiểm tra thêm", body: "Một số đời máy thuộc nhóm này hỗ trợ eSIM, một số thì không (tuỳ thị trường phân phối). Kiểm tra trong Cài đặt → Di động/Kết nối: nếu có mục \u201CThêm eSIM\u201D là dùng được, hoặc gửi tên máy cho tư vấn viên xác nhận." }
+        cond: { cls: "yes", title: "Có thể hỗ trợ — cần kiểm tra thêm", body: "Một số đời máy thuộc nhóm này hỗ trợ eSIM, một số thì không (tuỳ thị trường phân phối). Kiểm tra trong Cài đặt → Di động/Kết nối: nếu có mục <span class='hl-q'>\u201CThêm eSIM\u201D</span> là dùng được, hoặc gửi tên máy cho tư vấn viên xác nhận." }
       };
       document.getElementById("check-btn").addEventListener("click", function () {
         var v = document.getElementById("phone-select").value;
@@ -699,7 +707,7 @@
         box.className = "checker-result show " + a.cls;
         box.innerHTML = "<b></b><span></span>";
         box.querySelector("b").textContent = a.title;
-        box.querySelector("span").textContent = a.body;
+        box.querySelector("span").innerHTML = a.body;
       });
 
       // ---- Lead form: compose a consultation message ----

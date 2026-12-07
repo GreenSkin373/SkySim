@@ -66,6 +66,11 @@
   button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]),textarea{ min-height:2.75rem; }
   .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
   .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+  /* wordplay & quoted highlights */
+  .hl-pair{color:var(--amber);font-weight:800}
+  .hero .hl-pair{color:var(--gold)}
+  .hl-q{color:var(--teal);background:color-mix(in srgb, var(--teal) 13%, transparent);padding:.06em .38em;border-radius:6px;font-weight:700}
+  .finder-result .hl-q{color:#7ef0be;background:rgba(255,255,255,.14)}
 
   /* ---------- top bar ---------- */
   .topbar{
@@ -328,7 +333,7 @@
       <div>
         <span class="tag"><span class="dot"></span> Vietnam eSIM for international visitors</span>
         <h1>Touch down in Vietnam.<br />Already <em>online.</em></h1>
-        <p class="lede">Install your SkySim eSIM at home, before you fly. The moment your plane lands in Hanoi, Da Nang or Ho Chi Minh City, your phone connects — no airport SIM queue, no handing your passport to a kiosk, no tourist-counter prices.</p>
+        <p class="lede">Install your SkySim eSIM at home, before you fly. The moment your plane lands in Hanoi, Da Nang or Ho Chi Minh City, your phone connects — <span class="hl-pair">no airport SIM queue</span>, <span class="hl-pair">no handing your passport</span> to a kiosk, <span class="hl-pair">no tourist-counter prices</span>.</p>
         <div class="hero-cta">
           <a class="btn btn-amber" href="#plans">Find my Vietnam plan</a>
           <a class="btn btn-white" href="#setup">See how setup works</a>
@@ -396,7 +401,7 @@
             <li><span class="x"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span><b>Queue twice.</b> Immigration first, then the SIM counter line behind every other passenger from your flight.</span></li>
             <li><span class="x"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span><b>Hand over your passport.</b> Counters photocopy it for registration while you wait, documents out in a crowded hall.</span></li>
             <li><span class="x"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span><b>Tourist pricing, cash only.</b> Airport kiosks are the most expensive place in Vietnam to buy data — and the plan terms are rarely clear.</span></li>
-            <li><span class="x"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span><b>Offline until then.</b> No Grab, no hotel address, no messaging your host — exactly when you need all three.</span></li>
+            <li><span class="x"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span><span><b>Offline until then.</b> <span class="hl-pair">No Grab</span>, <span class="hl-pair">no hotel address</span>, <span class="hl-pair">no messaging your host</span> — exactly when you need all three.</span></li>
           </ul>
         </div>
         <div class="vs-mid" aria-hidden="true">VS</div>
@@ -425,7 +430,7 @@
         <div class="hour">
           <div class="t">MINUTE 0–10</div>
           <h3>Message home, check in</h3>
-          <p>"Landed safely" to family, a WhatsApp to your hotel or host, and your e-visa details on screen at immigration — no hunting for patchy airport Wi-Fi.</p>
+          <p><span class="hl-q">“Landed safely”</span> to family, a WhatsApp to your hotel or host, and your e-visa details on screen at immigration — no hunting for patchy airport Wi-Fi.</p>
         </div>
         <div class="hour">
           <div class="t">MINUTE 10–25</div>
@@ -440,7 +445,7 @@
         <div class="hour">
           <div class="t">FIRST EVENING</div>
           <h3>Eat like you planned it</h3>
-          <p>Find the phở place you saved, translate the menu with your camera, and pay-by-QR where it's offered. The trip starts on night one, not day two.</p>
+          <p>Find the phở place you saved, translate the menu with your camera, and pay-by-QR where it's offered. The trip starts on <span class="hl-pair">night one</span>, not <span class="hl-pair">day two</span>.</p>
         </div>
       </div>
     </div>
@@ -494,7 +499,7 @@
               <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#43e39b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>Works in cities, on the coast and along intercity routes</span></li>
               <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#43e39b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M20 6 9 17l-5-5"/></svg><span>Top up from your phone if you run low — no new SIM needed</span></li>
             </ul>
-            <div class="price-note">Prices depend on your travel dates and current network rates, so we quote them individually — no inflated "from" prices, and the quote is free.</div>
+            <div class="price-note">Prices depend on your travel dates and current network rates, so we quote them individually — no inflated <span class="hl-q">“from”</span> prices, and the quote is free.</div>
             <a class="btn btn-amber" href="#quote" id="res-cta">Get the exact price for this plan</a>
           </div>
         </div>
@@ -506,8 +511,8 @@
   <section id="coverage" style="padding-top:0">
     <div class="wrap">
       <div class="sec-head">
-        <h2>One eSIM, the whole Vietnam route</h2>
-        <p>Most visitors land in one city and leave from another. Your SkySim eSIM travels with you — here's where you'll lean on it.</p>
+        <h2><span class="hl-pair">One eSIM</span>, <span class="hl-pair">the whole Vietnam route</span></h2>
+        <p>Most visitors <span class="hl-pair">land in one city</span> and <span class="hl-pair">leave from another</span>. Your SkySim eSIM travels with you — here's where you'll lean on it.</p>
       </div>
       <div class="dest-grid">
         <article class="dest">
@@ -592,8 +597,8 @@
           <ol class="steps">
             <li><span class="n">1</span><div><h4>Request your quote &amp; order</h4><p>Tell us your dates and route below. We confirm the exact price first — you only pay when you're happy with it.</p></div></li>
             <li><span class="n">2</span><div><h4>Receive your QR code by email</h4><p>Your eSIM arrives as a QR code plus a manual code as backup. Keep the email on your phone and in your inbox.</p></div></li>
-            <li><span class="n">3</span><div><h4>Scan it on home Wi-Fi</h4><p>Settings → Mobile/Cellular → Add eSIM. Name it "Vietnam" so it's easy to find later. Two minutes, done.</p></div></li>
-            <li><span class="n">4</span><div><h4>Land and switch it on</h4><p>After touchdown, set the Vietnam eSIM as your data line and turn on data roaming for that line only. You're online before you reach immigration.</p></div></li>
+            <li><span class="n">3</span><div><h4>Scan it on home Wi-Fi</h4><p>Settings → Mobile/Cellular → Add eSIM. Name it <span class="hl-q">“Vietnam”</span> so it's easy to find later. Two minutes, done.</p></div></li>
+            <li><span class="n">4</span><div><h4>Land and switch it on</h4><p>After touchdown, set the Vietnam eSIM as your <span class="hl-pair">data line</span> and turn on data roaming for <span class="hl-pair">that line only</span>. You're online before you reach immigration.</p></div></li>
           </ol>
         </div>
       </div>
@@ -613,7 +618,7 @@
         </details>
         <details>
           <summary>Will I keep my WhatsApp and my home number?</summary>
-          <div class="a"><p>Yes. The eSIM is data-only and sits alongside your home SIM. WhatsApp, iMessage and your banking apps keep working on your usual number — set the eSIM as the data line and your home line stays reachable for calls and OTP texts.</p></div>
+          <div class="a"><p>Yes. The eSIM is data-only and sits alongside your home SIM. WhatsApp, iMessage and your banking apps keep working on your usual number — set the eSIM as the <span class="hl-pair">data line</span> and your <span class="hl-pair">home line</span> stays reachable for calls and OTP texts.</p></div>
         </details>
         <details>
           <summary>Can I make normal phone calls with it?</summary>
@@ -621,7 +626,7 @@
         </details>
         <details>
           <summary>What if I run out of data mid-trip?</summary>
-          <div class="a"><p>Message us from the quote form or your order email and we'll arrange a top-up on the same eSIM — no new QR code, no shop visit. Choosing one size up in the plan finder is the cheaper habit for heavy users.</p></div>
+          <div class="a"><p>Message us from the quote form or your order email and we'll arrange a top-up on the same eSIM — <span class="hl-pair">no new QR code</span>, <span class="hl-pair">no shop visit</span>. Choosing one size up in the plan finder is the cheaper habit for heavy users.</p></div>
         </details>
         <details>
           <summary>Does it work outside the big cities — Sapa, Ha Long Bay, the Mekong?</summary>
@@ -633,7 +638,7 @@
         </details>
         <details>
           <summary>Why is there no price on this page?</summary>
-          <div class="a"><p>Because network rates change with season and promotions, and we won't advertise a "from" price that your dates can't actually get. The quote is free, itemised and valid before you pay anything.</p></div>
+          <div class="a"><p>Because network rates change with season and promotions, and we won't advertise a <span class="hl-q">“from”</span> price that your dates can't actually get. The quote is free, itemised and valid before you pay anything.</p></div>
         </details>
       </div>
     </div>
